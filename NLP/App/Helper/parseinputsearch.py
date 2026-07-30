@@ -8,7 +8,7 @@ import difflib
 
 document_list = ['Accident Report Form' , 'Field Assembly Manual' , 'General Document' , 'Marketing General Document' , 
 'Marketing Model Specific  Document' , 'Operation and Maintenance Manual' , 'Parts Book' , 'Parts Book PDF' ,'Parts Public Document' , 
-'Parts Subsidiary Document' , 'Safety Training Material' , 'Service Komatsu Document' , 
+'Parts Subsidiary Document' , 'Safety Training Material' , 'Service  Document' , 
 'Service Private Document' , 'Service Public Document' , 'Shop Manual' , 'Training Public Document' , 
 'Parts Private Document' , 'Marketing News' , 'Price Lists' , 'Sales Brochuers' , 'Financial Bulletins' , 
 'Price And Policy Letters' , 'PSN Documents' , 'Quick Reference Sheet' , 'Forestry Products' , 'Sales Marketing' , 'Marketing Sales' , 
@@ -44,7 +44,7 @@ type1_products = ['Wheel Loaders', 'Hydraulic Mining Shovels',   'Battery Forkli
        'CE - Motor Graders','Log Loaders / Forestry Excavators (Forestry)', 'Felling Heads (Forestry)', 
        'CE - General Information', 'Forestry', 'Crawler Stabilizer', 'Motor Scrapers','Drills/ Pile Drivers','Electric Rope Shovels','Hybrid Shovels']
 
-type2_category1 = ['Finance', 'Komatsu Financial', 'Other Documents(CSS Miscellaneous)', 'Parts Operation',
+type2_category1 = ['Finance', ' Financial', 'Other Documents(CSS Miscellaneous)', 'Parts Operation',
        'Price And Policy Letters', 'Price Lists', 'Sales & Marketing', 'Sales Literature', 'Service Operation', 'Telematics', 'Training','Brand Management']
 
 type2_category2 = ['Product Type', 'Bulletins/PPL', 'Flyers', 'Communications','Price and Policy letters & Bulletins', 'Flyers/Ads',
@@ -55,11 +55,11 @@ type2_category2 = ['Product Type', 'Bulletins/PPL', 'Flyers', 'Communications','
        'CE -  Subject 8 Price Announcements - New Models', 'CE - Subject 9 Price Announcements - Product Price Changes or Additions',
        'CE - Subject 10 Freight and Handling Charges-Miscellaneous', 'CE - Subject 11 Consignment','CE - Subject 2 Sales and Service Agreement',
        'CE - Subject 3 Wholesale Discounts and Terms', 'CE - Subject 5 Price Protection and Price Guarantee', 'CE - Subject 6 Product Service Policies',
-       'CE - Subject 1 Price and Policy Letter and Machine Price List Distribution', 'Forestry-Komatsu', 'Competitive Information', 'KOMTRAX Material',
+       'CE - Subject 1 Price and Policy Letter and Machine Price List Distribution', 'Forestry-', 'Competitive Information', 'KOMTRAX Material',
        'Product Bulletins', 'Product News', 'Promotional Goods', 'Sales Presentations', 'Sales Guides', 'Sales Brochures',
        'Marketing Bulletins', 'Sales Presentation Kits', 'Outlet Clearance Guides', 'Forms', 'Brochures', 'KTIP - Tip of the week', 'Bid Specs', 
        'Posters', 'Marketing News','Competitive Info', 'Mining Division Application Studies', 'KOWA','Portuguese Spec Sheets', 'ReMarketing', 'DVDs', 'Videos', 'Sales Literature Listing', 'SEST Training Presentation',
-       'Spec and Application Handbook', 'Tier 4 Final Engine Demonstration', 'KOMTRAX and VHMS','Komatsu Logotype Manual', 'Product Guides', 'Product Training', 'Quick Reference', 'Compact Comparison Guide', 'Walkarounds',
+       'Spec and Application Handbook', 'Tier 4 Final Engine Demonstration', 'KOMTRAX and VHMS',' Logotype Manual', 'Product Guides', 'Product Training', 'Quick Reference', 'Compact Comparison Guide', 'Walkarounds',
        'Lift Charts', 'Available Inventory',  'Forklifts - Latin America Only', 'iMC Posters','iMC Product Bulletins', 'Spec Files', 'Application Engineering - Marketing News', 'Forestry Machines',
        'Safety', 'Service Policy & Management', 'Machine and Engine Model Reference Table', 'Training Manual ', 'Service Policy and Procedure Manual', 'Reman', 'Procedure for Set/Change/Cancel ', 'Pay Load Meter',
        'Suspension Rebuild ', 'Welding Manuals','Technical Support forms', 'Service Tool and Facility','Fuel Injection Pump Calibration Data', 'Service ICT System', 'Service Operation Kaizen', 'Service Program', 'Contract Business',

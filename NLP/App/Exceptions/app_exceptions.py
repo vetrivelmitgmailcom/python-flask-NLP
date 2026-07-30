@@ -1,9 +1,9 @@
-class KomatsuNLPBaseException(Exception):
+class NLPBaseException(Exception):
     """Base exception for all KomatsuNLP application errors.
 
     Every custom exception in this project inherits from this class so
     callers can catch all application-level errors with a single
-    ``except KomatsuNLPBaseException`` clause when needed.
+    ``except NLPBaseException`` clause when needed.
     """
 
     def __init__(self, message: str, cause: Exception = None):
@@ -20,7 +20,7 @@ class KomatsuNLPBaseException(Exception):
 # Configuration
 # ---------------------------------------------------------------------------
 
-class ConfigurationException(KomatsuNLPBaseException):
+class ConfigurationException(NLPBaseException):
     """Raised when application configuration fails to load or validate."""
 
 
@@ -38,15 +38,15 @@ class MissingEnvironmentVariableException(ConfigurationException):
 # Application startup
 # ---------------------------------------------------------------------------
 
-class AppStartupException(KomatsuNLPBaseException):
+class AppStartupException(NLPBaseException):
     """Raised when the Flask application fails to create or start."""
 
 
-class CSRFInitException(KomatsuNLPBaseException):
+class CSRFInitException(NLPBaseException):
     """Raised when CSRF protection cannot be initialised."""
 
 
-class RouteRegistrationException(KomatsuNLPBaseException):
+class RouteRegistrationException(NLPBaseException):
     """Raised when a Flask blueprint fails to register."""
 
     def __init__(self, blueprint_name: str, cause: Exception = None):
@@ -60,5 +60,5 @@ class RouteRegistrationException(KomatsuNLPBaseException):
 # Azure / telemetry
 # ---------------------------------------------------------------------------
 
-class AppInsightsException(KomatsuNLPBaseException):
+class AppInsightsException(NLPBaseException):
     """Kept for external use; not raised internally as Application Insights is optional."""

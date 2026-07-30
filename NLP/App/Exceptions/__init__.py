@@ -1,6 +1,6 @@
 # Exceptions package
 from App.Exceptions.app_exceptions import (
-    KomatsuNLPBaseException,
+    NLPBaseException,
     ConfigurationException,
     MissingEnvironmentVariableException,
     CSRFInitException,

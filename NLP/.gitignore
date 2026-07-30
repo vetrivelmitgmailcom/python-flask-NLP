@@ -7,8 +7,9 @@ venv/
 # Local env & bundles
 *.zip
 /.vs
+/vs/
 *.log
-KomatsuNLPLog/
+NLPLog/
 .github/
 
 # Build artifacts (Nuitka)

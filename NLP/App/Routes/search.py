@@ -13,7 +13,7 @@ from App.Services import get_logger
 search_blp = Blueprint(
     "search",
     __name__,
-    description="NLP-powered fuzzy search for Komatsu documents and products",
+    description="NLP-powered fuzzy search for  documents and products",
 )
 logger = get_logger(__name__)
 

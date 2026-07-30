@@ -1,4 +1,4 @@
-﻿# Komatsu NLP (Natural Language Processing) API
+﻿#  NLP (Natural Language Processing) API
 
 ## Prerequisites
 
@@ -318,8 +318,8 @@ Import the spec into Azure API Management:
 az apim api import \
   --resource-group <rg-name> \
   --service-name <apim-name> \
-  --api-id komatsu-nlp-api \
-  --path "komatsu" \
+  --api-id nlp-api \
+  --path "" \
   --specification-format OpenApiJson \
   --specification-url "https://<your-app>.azurewebsites.net/api/openapi/v3/openapi.json"
 ```
@@ -724,9 +724,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.backends.legacy:build"
 
 [project]
-name = "komatsu-nlp"
+name = "nlp"
 version = "1.0.0"
-description = "Komatsu NLP (Natural Language Processing) API"
+description = " NLP (Natural Language Processing) API"
 requires-python = ">=3.14"
 dependencies = [
     "Flask==3.1.3",
@@ -762,9 +762,9 @@ dev = [
 from setuptools import setup, find_packages
 
 setup(
-    name="komatsu-nlp",
+    name="nlp",
     version="1.0.0",
-    description="Komatsu NLP (Natural Language Processing) API",
+    description=" NLP (Natural Language Processing) API",
     python_requires=">=3.14",
     packages=find_packages(),
     install_requires=[

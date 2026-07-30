@@ -19,7 +19,7 @@ variables:
   pythonVersion: '3.14'
   artifactName: drop
   packageFolder: '$(Build.ArtifactStagingDirectory)/package'
-  packageFile: '$(Build.ArtifactStagingDirectory)/komatsu-nlp.zip'
+  packageFile: '$(Build.ArtifactStagingDirectory)/nlp.zip'
 
 steps:
 
