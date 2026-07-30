@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local env & bundles
+*.zip
+/.vs
+*.log
+KomatsuNLPLog/
+.github/
+
+# Build artifacts (Nuitka)
+app.build/
+app.dist/
+
+# Linter cache (Ruff)
+.ruff_cache/

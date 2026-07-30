@@ -1,0 +1,79 @@
+name: $(Year:yyyy).$(Month).$(DayOfMonth).$(Rev:r)
+
+trigger:
+  branches:
+    include:
+      - development
+  paths:
+    exclude:
+      - azure-pipelines.yml
+      - README.md
+      - .env
+      - .flaskenv
+      - .gitignore
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  pythonVersion: '3.14'
+  artifactName: drop
+  packageFolder: '$(Build.ArtifactStagingDirectory)/package'
+  packageFile: '$(Build.ArtifactStagingDirectory)/komatsu-nlp.zip'
+
+steps:
+
+  - task: UsePythonVersion@0
+    displayName: 'Use Python $(pythonVersion)'
+    inputs:
+      versionSpec: '$(pythonVersion)'
+
+  - script: |
+      python -c "open('requirements.txt', 'r', encoding='utf-8').read(); print('requirements.txt encoding OK (UTF-8)')"
+    displayName: 'Validate requirements encoding'
+
+  - script: |
+      python -m compileall . -q
+    displayName: 'Validate Python syntax'
+
+  - task: CopyFiles@2
+    displayName: 'Prepare deployment files'
+    inputs:
+      SourceFolder: '$(Build.SourcesDirectory)'
+      Contents: |
+        **
+        !.git/**
+        !**/__pycache__/**
+        !**/*.pyc
+        !**/.pytest_cache/**
+        !**/.venv/**
+        !venv/**
+        !.env
+        !.flaskenv
+        !.gitignore
+        !.github/**
+        !README.md
+        !azure-pipelines.yml
+        !.vs
+        !KomatsuNLPLog/**
+        !app.build/**
+        !app.dist/**
+        !.ruff_cache/**
+      TargetFolder: '$(packageFolder)'
+
+  - task: ArchiveFiles@2
+    displayName: 'Create deployment package'
+    inputs:
+      rootFolderOrFile: '$(packageFolder)'
+      includeRootFolder: false
+      archiveType: zip
+      archiveFile: '$(packageFile)'
+      replaceExistingArchive: true
+
+  - task: PublishBuildArtifacts@1
+    displayName: 'Publish build artifact'
+    inputs:
+      PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+      ArtifactName: '$(artifactName)'
+      publishLocation: Container
+...

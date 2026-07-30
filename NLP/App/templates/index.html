@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komatsu NLP API</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Komatsu NLP API</h1>
+        <p class="status"><span class="dot"></span>Service is Running</p>
+        <p class="env">Environment : {{ app_env | capitalize }}</p>
+    </div>
+</body>
+</html>
