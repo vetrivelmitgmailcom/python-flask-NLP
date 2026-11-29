@@ -55,7 +55,7 @@ steps:
         !README.md
         !azure-pipelines.yml
         !.vs
-        !KomatsuNLPLog/**
+        !python-flask-NLPLog/**
         !app.build/**
         !app.dist/**
         !.ruff_cache/**

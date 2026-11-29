@@ -36,13 +36,13 @@ class Config:
     AZURE_STORAGE_CONNECTION_STRING = os.getenv("AZURE_STORAGE_CONNECTION_STRING")
     AZURE_STORAGE_FOLDER_PATH       = os.getenv("AZURE_STORAGE_FOLDER_PATH")
     BLOB_LOG_CONTAINER_NAME = os.getenv("BLOB_LOG_CONTAINER_NAME")
-    BLOB_LOG_FOLDER         = os.getenv("BLOB_LOG_FOLDER",    "KomatsuNLP")
+    BLOB_LOG_FOLDER         = os.getenv("BLOB_LOG_FOLDER",    "python-flask-NLP")
 
     # --- Application Insights ---
     APPLICATIONINSIGHTS_CONNECTION_STRING = os.getenv("APPLICATIONINSIGHTS_CONNECTION_STRING")
 
     # --- OpenAPI / flask-smorest ---
-    API_TITLE = os.getenv("API_TITLE", "KomatsuNLP API")
+    API_TITLE = os.getenv("API_TITLE", "python-flask-NLP API")
     API_VERSION = os.getenv("API_VERSION", "v1")
     OPENAPI_VERSION = os.getenv("OPENAPI_VERSION", "3.0.3")
     OPENAPI_URL_PREFIX = os.getenv("OPENAPI_URL_PREFIX", "/api/openapi/v3")
@@ -69,8 +69,8 @@ class Config:
     APPINSIGHTS_LOG_LEVEL    = os.getenv("APPINSIGHTS_LOG_LEVEL",   DEFAULT_LOG_LEVEL)
 
     # --- Logging: file and blob output paths ---
-    LOG_DIR               = os.getenv("LOG_DIR",            "KomatsuNLPLog")
-    LOG_FILE_PREFIX       = os.getenv("LOG_FILE_PREFIX",    "KomatsuNLP-log")
+    LOG_DIR               = os.getenv("LOG_DIR",            "python-flask-NLPLog")
+    LOG_FILE_PREFIX       = os.getenv("LOG_FILE_PREFIX",    "python-flask-NLP-log")
 
     @staticmethod
     def validate() -> None:

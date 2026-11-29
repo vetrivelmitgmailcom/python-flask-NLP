@@ -10,7 +10,7 @@ class DailyFileHandler(logging.FileHandler):
     File path::
 
         <LOG_DIR>/<LOG_FILE_PREFIX> (YYYY-MM-DD).log
-        e.g.  KomatsuNLPLog/KomatsuNLP-log (2025-07-14).log
+        e.g.  python-flask-NLPLog/python-flask-NLP-log (2025-07-14).log
 
     Folder creation:
       - The log directory is created in ``__init__`` when the handler is

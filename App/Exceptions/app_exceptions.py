@@ -1,5 +1,5 @@
 class NLPBaseException(Exception):
-    """Base exception for all KomatsuNLP application errors.
+    """Base exception for all python-flask-NLP application errors.
 
     Every custom exception in this project inherits from this class so
     callers can catch all application-level errors with a single

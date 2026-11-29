@@ -7,7 +7,7 @@ class AzureBlobStorageHandler(logging.Handler):
     Blob path inside the container::
 
         <folder>/<LOG_FILE_PREFIX> (YYYY-MM-DD).log
-        e.g.  KomatsuNLP/KomatsuNLP-log (2025-07-14).log
+        e.g.  python-flask-NLP/python-flask-NLP-log (2025-07-14).log
 
     Container and folder creation:
       - The container is created automatically if it does not exist.

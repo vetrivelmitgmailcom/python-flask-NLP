@@ -3,7 +3,7 @@ from App.Helper.config import Config
 from App.Services.Logger.stream_handler import build_stream_handler
 from App.Services.Logger.file_handler import DailyFileHandler
 from App.Services.Logger.blob_handler import AzureBlobStorageHandler
-_LOGGER_PREFIX = "KomatsuNLP:"
+_LOGGER_PREFIX = "python-flask-NLP:"
 
 # Handlers are built once and shared by every logger returned from get_logger.
 _handlers = None
@@ -114,7 +114,7 @@ def _build_handlers() -> list:
 
 
 def get_logger(name: str, level=None) -> logging.Logger:
-    """Return a logger named ``KomatsuNLP:<name>``.
+    """Return a logger named ``python-flask-NLP:<name>``.
 
     Call as ``get_logger(__name__)`` from every module.  The three local
     handlers (stream, file, blob) are attached here; the Application

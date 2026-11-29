@@ -7,7 +7,7 @@
 ## Project Structure
 
 ```
-KomatsuNLP/
+python-flask-NLP/
 +-- App/
 ¦   +-- Helper/
 ¦   ¦   +-- __init__.py          # Exports Config, Utility, csrf, parse_search
@@ -138,7 +138,7 @@ If no output → no errors ✅
 ## Run the Application
 
 ```sh
-cd KomatsuNLP
+cd python-flask-NLP
 python app.py
 # or
 flask run
@@ -328,7 +328,7 @@ az apim api import \
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `API_TITLE` | `KomatsuNLP API` | API title shown in Swagger UI |
+| `API_TITLE` | `python-flask-NLP API` | API title shown in Swagger UI |
 | `API_VERSION` | `v1` | API version |
 | `OPENAPI_VERSION` | `3.0.3` | OpenAPI spec version |
 | `OPENAPI_URL_PREFIX` | `/api/openapi/v3` | Base path for spec/docs endpoints |
@@ -473,7 +473,7 @@ If `logger.setLevel` were removed or hardcoded to `WARNING`, the StreamHandler s
 
 ### Why `monitoring.py` Sets the Level on the AppInsights Handler
 
-`configure_azure_monitor()` attaches its handler to the **root logger**, not to the named `KomatsuNLP:*` loggers. There is no reference to that handler before the call, so `monitoring.py` uses a snapshot-diff pattern to find and configure it:
+`configure_azure_monitor()` attaches its handler to the **root logger**, not to the named `python-flask-NLP:*` loggers. There is no reference to that handler before the call, so `monitoring.py` uses a snapshot-diff pattern to find and configure it:
 
 ```python
 root_logger = logging.getLogger()
@@ -517,8 +517,8 @@ Blob naming follows the same daily convention as `DailyFileHandler`:
 
 ```
 app-logs/
-  KomatsuNLP (2024-05-01).log
-  KomatsuNLP (2024-05-02).log
+  python-flask-NLP (2024-05-01).log
+  python-flask-NLP (2024-05-02).log
   ...
 ```
 
