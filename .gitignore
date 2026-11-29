@@ -7,6 +7,7 @@ venv/
 # Local env & bundles
 *.zip
 /.vs
+.vs/
 *.log
 NLPLog/
 .github/
